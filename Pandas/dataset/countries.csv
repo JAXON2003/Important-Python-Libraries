@@ -1,0 +1,251 @@
+,name,region,independent,area,population,unMember,currency,currency_symbol,capital,lat,lng,timezones,language
+0,Wallis and Futuna,Oceania,False,142.0,11750,False,CFP franc,₣,Mata-Utu,-13.3,-176.2,UTC+12:00,French
+1,Iceland,Europe,True,103000.0,366425,True,Icelandic króna,kr,Reykjavik,65.0,-18.0,UTC,Icelandic
+2,Luxembourg,Europe,True,2586.0,632275,True,Euro,€,Luxembourg,49.75,6.16666666,UTC+01:00,German
+3,Mali,Africa,True,1240192.0,20250834,True,West African CFA franc,Fr,Bamako,17.0,-4.0,UTC,French
+4,Comoros,Africa,True,1862.0,869595,True,Comorian franc,Fr,Moroni,-12.16666666,44.25,UTC+03:00,Arabic
+5,Australia,Oceania,True,7692024.0,25687041,True,Australian dollar,$,Canberra,-27.0,133.0,UTC+05:00,English
+6,Estonia,Europe,True,45227.0,1331057,True,Euro,€,Tallinn,59.0,26.0,UTC+02:00,Estonian
+7,Canada,Americas,True,9984670.0,38005238,True,Canadian dollar,$,Ottawa,60.0,-95.0,UTC-08:00,English
+8,Belarus,Europe,True,207600.0,9398861,True,Belarusian ruble,Br,Minsk,53.0,28.0,UTC+03:00,Belarusian
+9,Guyana,Americas,True,214969.0,786559,True,Guyanese dollar,$,Georgetown,5.0,-59.0,UTC-04:00,English
+10,Gambia,Africa,True,10689.0,2416664,True,dalasi,D,Banjul,13.46666666,-16.56666666,UTC+00:00,English
+11,Tunisia,Africa,True,163610.0,11818618,True,Tunisian dinar,د.ت,Tunis,34.0,9.0,UTC+01:00,Arabic
+12,Cameroon,Africa,True,475442.0,26545864,True,Central African CFA franc,Fr,Yaoundé,6.0,12.0,UTC+01:00,English
+13,Rwanda,Africa,True,26338.0,12952209,True,Rwandan franc,Fr,Kigali,-2.0,30.0,UTC+02:00,English
+14,Cambodia,Asia,True,181035.0,16718971,True,Cambodian riel,៛,Phnom Penh,13.0,105.0,UTC+07:00,Khmer
+15,Benin,Africa,True,112622.0,12123198,True,West African CFA franc,Fr,Porto-Novo,9.5,2.25,UTC+01:00,French
+16,Greece,Europe,True,131990.0,10715549,True,Euro,€,Athens,39.0,22.0,UTC+02:00,Greek
+17,South Korea,Asia,True,100210.0,51780579,True,South Korean won,₩,Seoul,37.0,127.5,UTC+09:00,Korean
+18,Mauritius,Africa,True,2040.0,1265740,True,Mauritian rupee,₨,Port Louis,-20.28333333,57.55,UTC+04:00,English
+19,United States Virgin Islands,Americas,False,347.0,106290,False,United States dollar,$,Charlotte Amalie,18.35,-64.933333,UTC-04:00,English
+20,Åland Islands,Europe,False,1580.0,29458,False,Euro,€,Mariehamn,60.116667,19.9,UTC+02:00,Swedish
+21,San Marino,Europe,True,61.0,33938,True,Euro,€,City of San Marino,43.76666666,12.41666666,UTC+01:00,Italian
+22,Maldives,Asia,True,300.0,540542,True,Maldivian rufiyaa,.ރ,Malé,3.25,73.0,UTC+05:00,Maldivian
+23,Vanuatu,Oceania,True,12189.0,307150,True,Vanuatu vatu,Vt,Port Vila,-16.0,167.0,UTC+11:00,Bislama
+24,Malawi,Africa,True,118484.0,19129955,True,Malawian kwacha,MK,Lilongwe,-13.5,34.0,UTC+02:00,English
+25,Egypt,Africa,True,1002450.0,102334403,True,Egyptian pound,£,Cairo,27.0,30.0,UTC+02:00,Arabic
+26,Senegal,Africa,True,196722.0,16743930,True,West African CFA franc,Fr,Dakar,14.0,-14.0,UTC,French
+27,Georgia,Asia,True,69700.0,3714000,True,lari,₾,Tbilisi,42.0,43.5,UTC+04:00,Georgian
+28,New Zealand,Oceania,True,270467.0,5084300,True,New Zealand dollar,$,Wellington,-41.0,174.0,UTC-11:00,English
+29,Cape Verde,Africa,True,4033.0,555988,True,Cape Verdean escudo,Esc,Praia,16.5388,-23.0418,UTC-01:00,Portuguese
+30,Italy,Europe,True,301336.0,59554023,True,Euro,€,Rome,42.83333333,12.83333333,UTC+01:00,Italian
+31,Monaco,Europe,True,2.02,39244,True,Euro,€,Monaco,43.73333333,7.4,UTC+01:00,French
+32,Slovakia,Europe,True,49037.0,5458827,True,Euro,€,Bratislava,48.66666666,19.5,UTC+01:00,Slovak
+33,Uruguay,Americas,True,181034.0,3473727,True,Uruguayan peso,$,Montevideo,-33.0,-56.0,UTC-03:00,Spanish
+34,Laos,Asia,True,236800.0,7275556,True,Lao kip,₭,Vientiane,18.0,105.0,UTC+07:00,Lao
+35,Faroe Islands,Europe,False,1393.0,48865,False,Danish krone,kr,Tórshavn,62.0,-7.0,UTC+00:00,Danish
+36,Niue,Oceania,False,260.0,1470,False,New Zealand dollar,$,Alofi,-19.03333333,-169.86666666,UTC-11:00,English
+37,North Macedonia,Europe,True,25713.0,2077132,True,denar,den,Skopje,41.83333333,22.0,UTC+01:00,Macedonian
+38,Chile,Americas,True,756102.0,19116209,True,Chilean peso,$,Santiago,-30.0,-71.0,UTC-06:00,Spanish
+39,Cyprus,Europe,True,9251.0,1207361,True,Euro,€,Nicosia,35.0,33.0,UTC+02:00,Greek
+40,Macau,Asia,False,30.0,649342,False,Macanese pataca,P,,22.16666666,113.55,UTC+08:00,Portuguese
+41,El Salvador,Americas,True,21041.0,6486201,True,United States dollar,$,San Salvador,13.83333333,-88.91666666,UTC-06:00,Spanish
+42,Jordan,Asia,True,89342.0,10203140,True,Jordanian dinar,د.ا,Amman,31.0,36.0,UTC+03:00,Arabic
+43,Jamaica,Americas,True,10991.0,2961161,True,Jamaican dollar,$,Kingston,18.25,-77.5,UTC-05:00,English
+44,Barbados,Americas,True,430.0,287371,True,Barbadian dollar,$,Bridgetown,13.16666666,-59.53333333,UTC-04:00,English
+45,Western Sahara,Africa,False,266000.0,510713,False,Algerian dinar,دج,El Aaiún,24.5,-13.0,UTC+00:00,Berber
+46,Qatar,Asia,True,11586.0,2881060,True,Qatari riyal,ر.ق,Doha,25.5,51.25,UTC+03:00,Arabic
+47,Guatemala,Americas,True,108889.0,16858333,True,Guatemalan quetzal,Q,Guatemala City,15.5,-90.25,UTC-06:00,Spanish
+48,Micronesia,Oceania,True,702.0,115021,True,United States dollar,$,Palikir,6.91666666,158.25,UTC+10:00,English
+49,Montserrat,Americas,False,102.0,4922,False,Eastern Caribbean dollar,$,Plymouth,16.75,-62.2,UTC-04:00,English
+50,Papua New Guinea,Oceania,True,462840.0,8947027,True,Papua New Guinean kina,K,Port Moresby,-6.0,147.0,UTC+10:00,English
+51,Brazil,Americas,True,8515767.0,212559409,True,Brazilian real,R$,Brasília,-10.0,-55.0,UTC-05:00,Portuguese
+52,Lithuania,Europe,True,65300.0,2794700,True,Euro,€,Vilnius,56.0,24.0,UTC+02:00,Lithuanian
+53,French Guiana,Americas,False,83534.0,254541,False,Euro,€,Cayenne,4.0,-53.0,UTC-03:00,French
+54,Moldova,Europe,True,33846.0,2617820,True,Moldovan leu,L,Chișinău,47.0,29.0,UTC+02:00,Romanian
+55,Kyrgyzstan,Asia,True,199951.0,6591600,True,Kyrgyzstani som,с,Bishkek,41.0,75.0,UTC+06:00,Kyrgyz
+56,Curaçao,Americas,False,444.0,155014,False,Netherlands Antillean guilder,ƒ,Willemstad,12.116667,-68.933333,UTC-04:00,English
+57,Vietnam,Asia,True,331212.0,97338583,True,Vietnamese đồng,₫,Hanoi,16.16666666,107.83333333,UTC+07:00,Vietnamese
+58,Angola,Africa,True,1246700.0,32866268,True,Angolan kwanza,Kz,Luanda,-12.5,18.5,UTC+01:00,Portuguese
+59,Malaysia,Asia,True,330803.0,32365998,True,Malaysian ringgit,RM,Kuala Lumpur,2.5,112.5,UTC+08:00,English
+60,Switzerland,Europe,True,41284.0,8654622,True,Swiss franc,Fr.,Bern,47.0,8.0,UTC+01:00,French
+61,Thailand,Asia,True,513120.0,69799978,True,Thai baht,฿,Bangkok,15.0,100.0,UTC+07:00,Thai
+62,Dominican Republic,Americas,True,48671.0,10847904,True,Dominican peso,$,Santo Domingo,19.0,-70.66666666,UTC-04:00,Spanish
+63,Uzbekistan,Asia,True,447400.0,34232050,True,Uzbekistani soʻm,so'm,Tashkent,41.0,64.0,UTC+05:00,Russian
+64,Chad,Africa,True,1284000.0,16425859,True,Central African CFA franc,Fr,N'Djamena,15.0,19.0,UTC+01:00,Arabic
+65,Cocos (Keeling) Islands,Oceania,False,14.0,544,False,Australian dollar,$,West Island,12.1642,96.871,UTC+06:30,English
+66,Guinea,Africa,True,245857.0,13132792,True,Guinean franc,Fr,Conakry,11.0,-10.0,UTC,French
+67,Turks and Caicos Islands,Americas,False,948.0,38718,False,United States dollar,$,Cockburn Town,21.75,-71.58333333,UTC-04:00,English
+68,Puerto Rico,Americas,False,8870.0,3194034,False,United States dollar,$,San Juan,18.25,-66.5,UTC-04:00,English
+69,Bhutan,Asia,True,38394.0,771612,True,Bhutanese ngultrum,Nu.,Thimphu,27.5,90.5,UTC+06:00,Dzongkha
+70,Cayman Islands,Americas,False,264.0,65720,False,Cayman Islands dollar,$,George Town,19.3133,-81.2546,UTC-05:00,English
+71,Marshall Islands,Oceania,True,181.0,59194,True,United States dollar,$,Majuro,9.0,168.0,UTC+12:00,English
+72,Anguilla,Americas,False,91.0,13452,False,Eastern Caribbean dollar,$,The Valley,18.25,-63.16666666,UTC-04:00,English
+73,Mauritania,Africa,True,1030700.0,4649660,True,Mauritanian ouguiya,UM,Nouakchott,20.0,-12.0,UTC,Arabic
+74,Norway,Europe,True,323802.0,5379475,True,Norwegian krone,kr,Oslo,62.0,10.0,UTC+01:00,Norwegian Nynorsk
+75,Martinique,Americas,False,1128.0,378243,False,Euro,€,Fort-de-France,14.666667,-61.0,UTC-04:00,French
+76,Israel,Asia,True,20770.0,9216900,True,Israeli new shekel,₪,Jerusalem,31.47,35.13,UTC+02:00,Arabic
+77,Saint Barthélemy,Americas,False,21.0,4255,False,Euro,€,Gustavia,18.5,-63.41666666,UTC-04:00,French
+78,Ecuador,Americas,True,276841.0,17643060,True,United States dollar,$,Quito,-2.0,-77.5,UTC-06:00,Spanish
+79,Grenada,Americas,True,344.0,112519,True,Eastern Caribbean dollar,$,St. George's,12.11666666,-61.66666666,UTC-04:00,English
+80,Croatia,Europe,True,56594.0,4047200,True,Euro,€,Zagreb,45.16666666,15.5,UTC+01:00,Croatian
+81,Brunei,Asia,True,5765.0,437483,True,Brunei dollar,$,Bandar Seri Begawan,4.5,114.66666666,UTC+08:00,Malay
+82,Iraq,Asia,True,438317.0,40222503,True,Iraqi dinar,ع.د,Baghdad,33.0,44.0,UTC+03:00,Arabic
+83,Japan,Asia,True,377930.0,125836021,True,Japanese yen,¥,Tokyo,36.0,138.0,UTC+09:00,Japanese
+84,Lesotho,Africa,True,30355.0,2142252,True,Lesotho loti,L,Maseru,-29.5,28.5,UTC+02:00,English
+85,Tuvalu,Oceania,True,26.0,11792,True,Australian dollar,$,Funafuti,-8.0,178.0,UTC+12:00,English
+86,Heard Island and McDonald Islands,Antarctic,False,412.0,0,False,,,,53.0818,73.5042,UTC+05:00,English
+87,Finland,Europe,True,338424.0,5530719,True,Euro,€,Helsinki,64.0,26.0,UTC+02:00,Finnish
+88,South Sudan,Africa,True,619745.0,11193729,True,South Sudanese pound,£,Juba,7.0,30.0,UTC+03:00,English
+89,United States Minor Outlying Islands,Americas,False,34.2,300,False,United States dollar,$,Washington DC,19.3,166.633333,UTC-11:00,English
+90,"Saint Helena, Ascension and Tristan da Cunha",Africa,False,394.0,53192,False,Pound sterling,£,Jamestown,-15.95,-5.72,UTC+00:00,English
+91,Afghanistan,Asia,True,652230.0,40218234,True,Afghan afghani,؋,Kabul,33.0,65.0,UTC+04:30,Dari
+92,Solomon Islands,Oceania,True,28896.0,686878,True,Solomon Islands dollar,$,Honiara,-8.0,159.0,UTC+11:00,English
+93,China,Asia,True,9706961.0,1402112000,True,Chinese yuan,¥,Beijing,35.0,105.0,UTC+08:00,Chinese
+94,Eritrea,Africa,True,117600.0,5352000,True,Eritrean nakfa,Nfk,Asmara,15.0,39.0,UTC+03:00,Arabic
+95,Russia,Europe,True,17098242.0,144104080,True,Russian ruble,₽,Moscow,60.0,100.0,UTC+03:00,Russian
+96,Andorra,Europe,True,468.0,77265,True,Euro,€,Andorra la Vella,42.5,1.5,UTC+01:00,Catalan
+97,Armenia,Asia,True,29743.0,2963234,True,Armenian dram,֏,Yerevan,40.0,45.0,UTC+04:00,Armenian
+98,Austria,Europe,True,83871.0,8917205,True,Euro,€,Vienna,47.33333333,13.33333333,UTC+01:00,German
+99,Suriname,Americas,True,163820.0,586634,True,Surinamese dollar,$,Paramaribo,4.0,-56.0,UTC-03:00,Dutch
+100,Spain,Europe,True,505992.0,47351567,True,Euro,€,Madrid,40.0,-4.0,UTC,Spanish
+101,Tokelau,Oceania,False,12.0,1411,False,New Zealand dollar,$,Fakaofo,-9.0,-172.0,UTC+13:00,English
+102,Bahamas,Americas,True,13943.0,393248,True,Bahamian dollar,$,Nassau,25.0343,-77.3963,UTC-05:00,English
+103,Sint Maarten,Americas,False,34.0,40812,False,Netherlands Antillean guilder,ƒ,Philipsburg,18.033333,-63.05,UTC-04:00,English
+104,Belize,Americas,True,22966.0,397621,True,Belize dollar,$,Belmopan,17.25,-88.75,UTC-06:00,Belizean Creole
+105,Jersey,Europe,False,116.0,100800,False,British pound,£,Saint Helier,49.25,-2.16666666,UTC+01:00,English
+106,Sweden,Europe,True,450295.0,10353442,True,Swedish krona,kr,Stockholm,62.0,15.0,UTC+01:00,Swedish
+107,Botswana,Africa,True,582000.0,2351625,True,Botswana pula,P,Gaborone,-22.0,24.0,UTC+02:00,English
+108,Isle of Man,Europe,False,572.0,85032,False,British pound,£,Douglas,54.25,-4.5,UTC+00:00,English
+109,United Arab Emirates,Asia,True,83600.0,9890400,True,United Arab Emirates dirham,د.إ,Abu Dhabi,24.0,54.0,UTC+04:00,Arabic
+110,Iran,Asia,True,1648195.0,83992953,True,Iranian rial,﷼,Tehran,32.0,53.0,UTC+03:30,Persian (Farsi)
+111,Gabon,Africa,True,267668.0,2225728,True,Central African CFA franc,Fr,Libreville,-1.0,11.75,UTC+01:00,French
+112,Saint Kitts and Nevis,Americas,True,261.0,53192,True,Eastern Caribbean dollar,$,Basseterre,17.33333333,-62.75,UTC-04:00,English
+113,Equatorial Guinea,Africa,True,28051.0,1402985,True,Central African CFA franc,Fr,Malabo,2.0,10.0,UTC+01:00,French
+114,São Tomé and Príncipe,Africa,True,964.0,219161,True,São Tomé and Príncipe dobra,Db,São Tomé,1.0,7.0,UTC,Portuguese
+115,Greenland,Americas,False,2166086.0,56367,False,krone,kr.,Nuuk,72.0,-40.0,UTC-04:00,Greenlandic
+116,Bangladesh,Asia,True,147570.0,164689383,True,Bangladeshi taka,৳,Dhaka,24.0,90.0,UTC+06:00,Bengali
+117,Romania,Europe,True,238391.0,19286123,True,Romanian leu,lei,Bucharest,46.0,25.0,UTC+02:00,Romanian
+118,British Indian Ocean Territory,Africa,False,60.0,3000,False,United States dollar,$,Diego Garcia,-6.0,71.5,UTC+06:00,English
+119,Sudan,Africa,True,1886068.0,43849269,True,,,Khartoum,15.0,30.0,UTC+03:00,Arabic
+120,Bosnia and Herzegovina,Europe,True,51209.0,3280815,True,,,Sarajevo,44.0,18.0,UTC+01:00,Bosnian
+121,Malta,Europe,True,316.0,525285,True,Euro,€,Valletta,35.9375,14.3754,UTC+01:00,English
+122,Seychelles,Africa,True,452.0,98462,True,Seychellois rupee,₨,Victoria,-4.58333333,55.66666666,UTC+04:00,Seychellois Creole
+123,Sri Lanka,Asia,True,65610.0,21919000,True,Sri Lankan rupee,Rs  රු,Sri Jayawardenepura Kotte,7.0,81.0,UTC+05:30,Sinhala
+124,Mexico,Americas,True,1964375.0,128932753,True,Mexican peso,$,Mexico City,23.0,-102.0,UTC-08:00,Spanish
+125,Yemen,Asia,True,527968.0,29825968,True,Yemeni rial,﷼,Sana'a,15.0,48.0,UTC+03:00,Arabic
+126,British Virgin Islands,Americas,False,151.0,30237,False,United States dollar,$,Road Town,18.431383,-64.62305,UTC-04:00,English
+127,Netherlands,Europe,True,41850.0,16655799,True,Euro,€,Amsterdam,52.5,5.75,UTC+01:00,Dutch
+128,Paraguay,Americas,True,406752.0,7132530,True,Paraguayan guaraní,₲,Asunción,-23.0,-58.0,UTC-04:00,Guaraní
+129,United Kingdom,Europe,True,242900.0,67215293,True,British pound,£,London,54.0,-2.0,UTC-08:00,English
+130,Venezuela,Americas,True,916445.0,28435943,True,Venezuelan bolívar soberano,Bs.S.,Caracas,8.0,-66.0,UTC-04:00,Spanish
+131,Bouvet Island,Antarctic,False,49.0,0,False,,,,54.4208,3.3464,UTC+01:00,Norwegian
+132,Ukraine,Europe,True,603500.0,44134693,True,Ukrainian hryvnia,₴,Kyiv,49.0,32.0,UTC+02:00,Ukrainian
+133,Morocco,Africa,True,446550.0,36910558,True,Moroccan dirham,د.م.,Rabat,32.0,-5.0,UTC,Arabic
+134,Portugal,Europe,True,92090.0,10305564,True,Euro,€,Lisbon,39.5,-8.0,UTC-01:00,Portuguese
+135,Pakistan,Asia,True,881912.0,220892331,True,Pakistani rupee,₨,Islamabad,30.0,70.0,UTC+05:00,English
+136,Saint Vincent and the Grenadines,Americas,True,389.0,110947,True,Eastern Caribbean dollar,$,Kingstown,13.25,-61.2,UTC-04:00,English
+137,North Korea,Asia,True,120538.0,25778815,True,North Korean won,₩,Pyongyang,40.0,127.0,UTC+09:00,Korean
+138,Slovenia,Europe,True,20273.0,2100126,True,Euro,€,Ljubljana,46.11666666,14.81666666,UTC+01:00,Slovene
+139,Ivory Coast,Africa,True,322463.0,26378275,True,West African CFA franc,Fr,Yamoussoukro,8.0,-5.0,UTC,French
+140,Palestine,Asia,False,6220.0,4803269,False,Egyptian pound,E£,Ramallah,31.9,35.2,UTC+02:00,Arabic
+141,Caribbean Netherlands,Americas,False,328.0,25987,False,United States dollar,$,Kralendijk,12.18,-68.25,UTC-04:00,English
+142,Belgium,Europe,True,30528.0,11555997,True,Euro,€,Brussels,50.83333333,4.0,UTC+01:00,German
+143,Zimbabwe,Africa,True,390757.0,14862927,True,Zimbabwean dollar,$,Harare,-20.0,30.0,UTC+02:00,Chibarwe
+144,Tanzania,Africa,True,945087.0,59734213,True,Tanzanian shilling,Sh,Dodoma,-6.0,35.0,UTC+03:00,English
+145,Togo,Africa,True,56785.0,8278737,True,West African CFA franc,Fr,Lomé,8.0,1.16666666,UTC,French
+146,Cook Islands,Oceania,False,236.0,18100,False,Cook Islands dollar,$,Avarua,-21.23333333,-159.76666666,UTC-10:00,English
+147,Guadeloupe,Americas,False,1628.0,400132,False,Euro,€,Basse-Terre,16.25,-61.583333,UTC-04:00,French
+148,New Caledonia,Oceania,False,18575.0,271960,False,CFP franc,₣,Nouméa,-21.5,165.5,UTC+11:00,French
+149,Saint Lucia,Americas,True,616.0,183629,True,Eastern Caribbean dollar,$,Castries,13.88333333,-60.96666666,UTC-04:00,English
+150,South Georgia,Antarctic,False,3903.0,30,False,Saint Helena pound,£,King Edward Point,-54.5,-37.0,UTC-02:00,English
+151,Poland,Europe,True,312679.0,37950802,True,Polish złoty,zł,Warsaw,52.0,20.0,UTC+01:00,Polish
+152,Samoa,Oceania,True,2842.0,198410,True,Samoan tālā,T,Apia,-13.58333333,-172.33333333,UTC+13:00,English
+153,Czechia,Europe,True,78865.0,10698896,True,Czech koruna,Kč,Prague,49.75,15.5,UTC+01:00,Czech
+154,Indonesia,Asia,True,1904569.0,273523621,True,Indonesian rupiah,Rp,Jakarta,-5.0,120.0,UTC+07:00,Indonesian
+155,Bolivia,Americas,True,1098581.0,11673029,True,Bolivian boliviano,Bs.,Sucre,-17.0,-65.0,UTC-04:00,Aymara
+156,Colombia,Americas,True,1141748.0,50882884,True,Colombian peso,$,Bogotá,4.0,-72.0,UTC-05:00,Spanish
+157,Honduras,Americas,True,112492.0,9904608,True,Honduran lempira,L,Tegucigalpa,15.0,-86.5,UTC-06:00,Spanish
+158,Denmark,Europe,True,43094.0,5831404,True,Danish krone,kr,Copenhagen,56.0,10.0,UTC-04:00,Danish
+159,Central African Republic,Africa,True,622984.0,4829764,True,Central African CFA franc,Fr,Bangui,7.0,21.0,UTC+01:00,French
+160,Libya,Africa,True,1759540.0,6871287,True,Libyan dinar,ل.د,Tripoli,25.0,17.0,UTC+01:00,Arabic
+161,Guinea-Bissau,Africa,True,36125.0,1967998,False,West African CFA franc,Fr,Bissau,12.0,-15.0,UTC,Portuguese
+162,Mongolia,Asia,True,1564110.0,3278292,True,Mongolian tögrög,₮,Ulan Bator,46.0,105.0,UTC+07:00,Mongolian
+163,DR Congo,Africa,True,2344858.0,108407721,True,Congolese franc,FC,Kinshasa,0.0,25.0,UTC+01:00,French
+164,Falkland Islands,Americas,False,12173.0,2563,False,Falkland Islands pound,£,Stanley,-51.75,-59.0,UTC-04:00,English
+165,Nauru,Oceania,True,21.0,10834,True,Australian dollar,$,Yaren,-0.53333333,166.91666666,UTC+12:00,English
+166,Syria,Asia,True,185180.0,17500657,True,Syrian pound,£,Damascus,35.0,38.0,UTC+02:00,Arabic
+167,Montenegro,Europe,True,13812.0,621718,True,Euro,€,Podgorica,42.5,19.3,UTC+01:00,Montenegrin
+168,France,Europe,True,551695.0,67391582,True,Euro,€,Paris,46.0,2.0,UTC-10:00,French
+169,Zambia,Africa,True,752612.0,18383956,True,Zambian kwacha,ZK,Lusaka,-15.0,30.0,UTC+02:00,English
+170,Myanmar,Asia,True,676578.0,54409794,True,Burmese kyat,Ks,Naypyidaw,22.0,98.0,UTC+06:30,Burmese
+171,Saint Pierre and Miquelon,Americas,False,242.0,6069,False,Euro,€,Saint-Pierre,46.83333333,-56.33333333,UTC-03:00,French
+172,Costa Rica,Americas,True,51100.0,5094114,True,Costa Rican colón,₡,San José,10.0,-84.0,UTC-06:00,Spanish
+173,Somalia,Africa,True,637657.0,15893219,True,Somali shilling,Sh,Mogadishu,10.0,49.0,UTC+03:00,Arabic
+174,Ireland,Europe,True,70273.0,4994724,True,Euro,€,Dublin,53.0,-8.0,UTC,English
+175,French Polynesia,Oceania,False,4167.0,280904,False,CFP franc,₣,Papeetē,17.6797,149.4068,UTC-10:00,French
+176,Pitcairn Islands,Oceania,False,47.0,56,False,New Zealand dollar,$,Adamstown,-25.06666666,-130.1,UTC-08:00,English
+177,Hungary,Europe,True,93028.0,9749763,True,Hungarian forint,Ft,Budapest,47.0,20.0,UTC+01:00,Hungarian
+178,Turkey,Asia,True,783562.0,84339067,True,Turkish lira,₺,Ankara,39.0,35.0,UTC+03:00,Turkish
+179,Oman,Asia,True,309500.0,5106622,True,Omani rial,ر.ع.,Muscat,21.0,57.0,UTC+04:00,Arabic
+180,Guam,Oceania,False,549.0,168783,False,United States dollar,$,Hagåtña,13.46666666,144.78333333,UTC+10:00,Chamorro
+181,Nepal,Asia,True,147181.0,29136808,True,Nepalese rupee,₨,Kathmandu,28.0,84.0,UTC+05:45,Nepali
+182,Liechtenstein,Europe,True,160.0,38137,True,Swiss franc,Fr,Vaduz,47.26666666,9.53333333,UTC+01:00,German
+183,Madagascar,Africa,True,587041.0,27691019,True,Malagasy ariary,Ar,Antananarivo,-20.0,47.0,UTC+03:00,French
+184,Kazakhstan,Asia,True,2724900.0,18754440,True,Kazakhstani tenge,₸,Nur-Sultan,48.0196,66.9237,UTC+05:00,Kazakh
+185,Djibouti,Africa,True,23200.0,988002,True,Djiboutian franc,Fr,Djibouti,11.5,43.0,UTC+03:00,Arabic
+186,Gibraltar,Europe,False,6.0,33691,False,Gibraltar pound,£,Gibraltar,36.13333333,-5.35,UTC+01:00,English
+187,Guernsey,Europe,False,78.0,62999,False,British pound,£,St. Peter Port,49.46666666,-2.58333333,UTC+00:00,English
+188,Namibia,Africa,True,825615.0,2540916,True,Namibian dollar,$,Windhoek,-22.0,17.0,UTC+01:00,Afrikaans
+189,Republic of the Congo,Africa,True,342000.0,5657000,True,Central African CFA franc,Fr,Brazzaville,-1.0,15.0,UTC+01:00,French
+190,Germany,Europe,True,357114.0,83240525,True,Euro,€,Berlin,51.0,9.0,UTC+01:00,German
+191,Vatican City,Europe,True,0.44,451,False,Euro,€,Vatican City,41.9,12.45,UTC+01:00,Italian
+192,French Southern and Antarctic Lands,Antarctic,False,7747.0,400,False,Euro,€,Port-aux-Français,-49.25,69.167,UTC+05:00,French
+193,Albania,Europe,True,28748.0,2837743,True,Albanian lek,L,Tirana,41.0,20.0,UTC+01:00,Albanian
+194,Algeria,Africa,True,2381741.0,44700000,True,Algerian dinar,د.ج,Algiers,28.0,3.0,UTC+01:00,Arabic
+195,Mayotte,Africa,False,374.0,226915,False,Euro,€,Mamoudzou,-12.83333333,45.16666666,UTC+03:00,French
+196,Haiti,Americas,True,27750.0,11402533,True,Haitian gourde,G,Port-au-Prince,19.0,-72.41666666,UTC-05:00,French
+197,Svalbard and Jan Mayen,Europe,False,61399.0,2562,False,krone,kr,Longyearbyen,78.0,20.0,UTC+01:00,Norwegian
+198,Tonga,Oceania,True,747.0,105697,True,Tongan paʻanga,T$,Nuku'alofa,-20.0,-175.0,UTC+13:00,English
+199,Hong Kong,Asia,False,1104.0,7500700,False,Hong Kong dollar,$,City of Victoria,22.267,114.188,UTC+08:00,English
+200,Singapore,Asia,True,710.0,5685807,True,Singapore dollar,$,Singapore,1.36666666,103.8,UTC+08:00,English
+201,Antigua and Barbuda,Americas,True,442.0,97928,True,Eastern Caribbean dollar,$,Saint John's,17.05,-61.8,UTC-04:00,English
+202,Saudi Arabia,Asia,True,2149690.0,34813867,True,Saudi riyal,ر.س,Riyadh,25.0,45.0,UTC+03:00,Arabic
+203,Cuba,Americas,True,109884.0,11326616,True,Cuban convertible peso,$,Havana,21.5,-80.0,UTC-05:00,Spanish
+204,Panama,Americas,True,75417.0,4314768,True,Panamanian balboa,B/.,Panama City,9.0,-80.0,UTC-05:00,Spanish
+205,Liberia,Africa,True,111369.0,5057677,True,Liberian dollar,$,Monrovia,6.5,-9.5,UTC,English
+206,Azerbaijan,Asia,True,86600.0,10110116,True,Azerbaijani manat,₼,Baku,40.5,47.5,UTC+04:00,Azerbaijani
+207,Latvia,Europe,True,64559.0,1901548,True,Euro,€,Riga,57.0,25.0,UTC+02:00,Latvian
+208,Antarctica,Antarctic,False,14000000.0,1000,False,,,,-90.0,0.0,UTC-03:00,
+209,Kiribati,Oceania,True,811.0,119446,True,Australian dollar,$,South Tarawa,1.41666666,173.0,UTC+12:00,English
+210,Ethiopia,Africa,True,1104300.0,114963583,True,Ethiopian birr,Br,Addis Ababa,8.0,38.0,UTC+03:00,Amharic
+211,Niger,Africa,True,1267000.0,24206636,True,West African CFA franc,Fr,Niamey,16.0,8.0,UTC+01:00,French
+212,Trinidad and Tobago,Americas,True,5130.0,1399491,True,Trinidad and Tobago dollar,$,Port of Spain,10.6918,-61.2225,UTC-04:00,English
+213,Sierra Leone,Africa,True,71740.0,7976985,True,Sierra Leonean leone,Le,Freetown,8.5,-11.5,UTC,English
+214,Mozambique,Africa,True,801590.0,31255435,True,Mozambican metical,MT,Maputo,-18.25,35.0,UTC+02:00,Portuguese
+215,Palau,Oceania,True,459.0,18092,True,United States dollar,$,Ngerulmud,7.5,134.5,UTC+09:00,English
+216,Fiji,Oceania,True,18272.0,896444,True,Fijian dollar,$,Suva,17.7134,178.065,UTC+12:00,English
+217,Réunion,Africa,False,2511.0,840974,False,Euro,€,Saint-Denis,-21.15,55.5,UTC+04:00,French
+218,Norfolk Island,Oceania,False,36.0,2302,False,Australian dollar,$,Kingston,-29.03333333,167.95,UTC+11:30,English
+219,Turkmenistan,Asia,True,488100.0,6031187,True,Turkmenistan manat,m,Ashgabat,40.0,60.0,UTC+05:00,Russian
+220,Tajikistan,Asia,True,143100.0,9537642,True,Tajikistani somoni,ЅМ,Dushanbe,39.0,71.0,UTC+05:00,Russian
+221,Lebanon,Asia,True,10452.0,6825442,True,Lebanese pound,ل.ل,Beirut,33.83333333,35.83333333,UTC+02:00,Arabic
+222,Nigeria,Africa,True,923768.0,206139587,True,Nigerian naira,₦,Abuja,10.0,8.0,UTC+01:00,English
+223,United States,Americas,True,9372610.0,329484123,True,United States dollar,$,"Washington, D.C.",38.0,-97.0,UTC-12:00,English
+224,Argentina,Americas,True,2780400.0,45376763,True,Argentine peso,$,Buenos Aires,-34.0,-64.0,UTC-03:00,Guaraní
+225,Burkina Faso,Africa,True,272967.0,20903278,True,West African CFA franc,Fr,Ouagadougou,13.0,-2.0,UTC,French
+226,Christmas Island,Oceania,False,135.0,2072,False,Australian dollar,$,Flying Fish Cove,-10.5,105.66666666,UTC+07:00,English
+227,Bermuda,Americas,False,54.0,63903,False,Bermudian dollar,$,Hamilton,32.33333333,-64.75,UTC-04:00,English
+228,Nicaragua,Americas,True,130373.0,6624554,True,Nicaraguan córdoba,C$,Managua,13.0,-85.0,UTC-06:00,Spanish
+229,Eswatini,Africa,True,17364.0,1160164,True,Swazi lilangeni,L,Mbabane,-26.5,31.5,UTC+02:00,English
+230,Bahrain,Asia,True,765.0,1701583,True,Bahraini dinar,.د.ب,Manama,26.0,50.55,UTC+03:00,Arabic
+231,Kenya,Africa,True,580367.0,53771300,True,Kenyan shilling,Sh,Nairobi,1.0,38.0,UTC+03:00,English
+232,Serbia,Europe,True,88361.0,6908224,True,Serbian dinar,дин.,Belgrade,44.0,21.0,UTC+01:00,Serbian
+233,Timor-Leste,Asia,True,14874.0,1318442,True,United States dollar,$,Dili,-8.83333333,125.91666666,UTC+09:00,Portuguese
+234,Dominica,Americas,True,751.0,71991,True,Eastern Caribbean dollar,$,Roseau,15.41666666,-61.33333333,UTC-04:00,English
+235,Northern Mariana Islands,Oceania,False,464.0,57557,False,United States dollar,$,Saipan,15.2,145.75,UTC+10:00,Carolinian
+236,Philippines,Asia,True,342353.0,109581085,True,Philippine peso,₱,Manila,13.0,122.0,UTC+08:00,English
+237,Kosovo,Europe,,10908.0,1775378,False,Euro,€,Pristina,42.666667,21.166667,UTC+01:00,Albanian
+238,Kuwait,Asia,True,17818.0,4270563,True,Kuwaiti dinar,د.ك,Kuwait City,29.5,45.75,UTC+03:00,Arabic
+239,Taiwan,Asia,False,36193.0,23503349,False,New Taiwan dollar,$,Taipei,23.5,121.0,UTC+08:00,Chinese
+240,Burundi,Africa,True,27834.0,11890781,True,Burundian franc,Fr,Gitega,-3.5,30.0,UTC+02:00,French
+241,American Samoa,Oceania,False,199.0,55197,False,United States dollar,$,Pago Pago,-14.33333333,-170.0,UTC-11:00,English
+242,Bulgaria,Europe,True,110879.0,6927288,True,Bulgarian lev,лв,Sofia,43.0,25.0,UTC+02:00,Bulgarian
+243,South Africa,Africa,True,1221037.0,59308690,True,South African rand,R,Pretoria,-29.0,24.0,UTC+02:00,Afrikaans
+244,Peru,Americas,True,1285216.0,32971846,True,Peruvian sol,S/ ,Lima,-10.0,-76.0,UTC-05:00,Aymara
+245,Aruba,Americas,False,180.0,106766,False,Aruban florin,ƒ,Oranjestad,12.5,-69.96666666,UTC-04:00,Dutch
+246,Ghana,Africa,True,238533.0,31072945,True,Ghanaian cedi,₵,Accra,8.0,-2.0,UTC,English
+247,Saint Martin,Americas,False,53.0,38659,False,Euro,€,Marigot,18.0708,63.0501,UTC-04:00,French
+248,India,Asia,True,3287590.0,1380004385,True,Indian rupee,₹,New Delhi,20.0,77.0,UTC+05:30,English
+249,Uganda,Africa,True,241550.0,45741000,True,Ugandan shilling,Sh,Kampala,1.0,32.0,UTC+03:00,English
